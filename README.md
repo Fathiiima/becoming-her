@@ -1,0 +1,9 @@
+# Becoming Her
+A static, responsive, installable personal dashboard, with no build step. Serve this directory on HTTPS (GitHub Pages) or localhost. All personal records are stored locally; do not commit any personal backup JSON.
+## Setup
+1. Enable GitHub Pages from the main branch root. Open the site in Chrome and select Add to Home screen / Install.
+2. In Google Cloud create your own project, enable Drive API, Calendar API and Tasks API. Configure the OAuth consent screen (External testing with your own account as test user, or Internal if applicable). Create a Web application OAuth client with the published site origin as an authorized JavaScript origin (for GitHub Pages, https://USERNAME.github.io). No client secret is used.
+3. Enter the OAuth client ID in Settings & sync; authorize access. Private Drive appDataFolder stores the JSON state. Calendar/Tasks import is read-only and on demand; reconnect as tokens expire.
+4. Import the private starter backup (provided separately) via Settings. Then sync. Export occasional independent backups. Local data is not encrypted. Concurrent edits to the same record use last timestamp; avoid simultaneous editing across devices pending stronger conflict controls.
+## Limitations
+The initial release has curated rotating lessons and ideas, not live AI generation, native recorded Emirati audio or automated pronunciation scoring. Browser speech depends on available device voices. Calendar import is primary calendar and dated tasks; no Google write-back, background webhook or pagination yet. Google account integration must be configured and tested. File uploads limited to 500 KB each; use private links for big media. No automatic social publishing or account analytics. No chat-to-dashboard integration yet. Financial amounts are manual estimates; verify bills and upcoming obligations. No paid service required by the source code.
